@@ -1,0 +1,19 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings and workspace files
+.vscode/
+.idea/
+
+# Temporary and log files
+*.log
+*.tmp
+
+# Local environment and secrets
+.env
+.env.*
+
+# Optional dependencies/build outputs if added in a future version
+node_modules/
+dist/
